@@ -1,0 +1,100 @@
+{
+  "totalVertices": 11,
+  "vertices": [
+    {
+      "id": 1,
+      "x": 90,
+      "y": 300,
+      "nombre": "Piura",
+      "adyacentes": [
+        { "destino": 2, "distancia": "N" }
+      ]
+    },
+    {
+      "id": 2,
+      "x": 80,
+      "y": 280,
+      "nombre": "tahua",
+      "adyacentes": [
+        { "destino": 3, "distancia": "N" }
+      ]
+    },
+    {
+      "id": 3,
+      "x": 75,
+      "y": 220,
+      "nombre": "cuy",
+      "adyacentes": [
+        { "destino": 4, "distancia": "N" },
+        { "destino": 7, "distancia": "N" }
+      ]
+    },
+    {
+      "id": 4,
+      "x": 70,
+      "y": 200,
+      "nombre": "Pulpo",
+      "adyacentes": [
+        { "destino": 5, "distancia": "N" }
+      ]
+    },
+    {
+      "id": 5,
+      "x": 67,
+      "y": 180,
+      "nombre": "AS",
+      "adyacentes": [
+        { "destino": 6, "distancia": "N" }
+      ]
+    },
+    {
+      "id": 6,
+      "x": 50,
+      "y": 150,
+      "nombre": "ulti6",
+      "adyacentes": []
+    },
+    {
+      "id": 7,
+      "x": 110,
+      "y": 225,
+      "nombre": "payet",
+      "adyacentes": [
+        { "destino": 8, "distancia": "N" }
+      ]
+    },
+    {
+      "id": 8,
+      "x": 150,
+      "y": 220,
+      "nombre": "B",
+      "adyacentes": [
+        { "destino": 9, "distancia": "N" }
+      ]
+    },
+    {
+      "id": 9,
+      "x": 170,
+      "y": 200,
+      "nombre": "A",
+      "adyacentes": [
+        { "destino": 10, "distancia": "N" },
+        { "destino": 11, "distancia": "N" }
+      ]
+    },
+    {
+      "id": 10,
+      "x": 160,
+      "y": 180,
+      "nombre": "ulti10",
+      "adyacentes": []
+    },
+    {
+      "id": 11,
+      "x": 190,
+      "y": 170,
+      "nombre": "ulti11",
+      "adyacentes": []
+    }
+  ]
+}
